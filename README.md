@@ -15,3 +15,8 @@ npx uri-scheme open exp://192.168.100.71:8081/--/product --ios
 ```bash
 npx uri-scheme open exp://192.168.100.71:8081/--/product --android
 ```
+
+
+
+https://github.com/user-attachments/assets/7b135985-d4b4-496c-8946-27257abdf065
+
